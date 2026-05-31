@@ -1,0 +1,19 @@
+
+.ladies {
+    display: inline-block;
+    width: 100%;
+    background-color: #fdf3f1;
+
+}
+
+/* .ladies.owl-carousel .owl-nav.disabled{
+    display: block;
+
+} */
+ .ladies.owl-carousel .owl-dots.disabled{
+    display: block;
+}
+
+.ladies{
+    text-align: right;
+}
